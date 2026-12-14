@@ -9,7 +9,7 @@
 # says go 1.27.2) and gcr.io/distroless/static-debian13:nonroot. Move tag and digest together when go.mod's version
 # moves; Dependabot (docker ecosystem) proposes new digests.
 
-FROM golang:1.27.2-alpine3.24@sha256:f92b6ef800e499660581efdabdf25d9d817a9d124eaf900924f0504e7e27e12d AS build
+FROM golang:1.27.5-alpine3.24@sha256:73ccbb50bd7aee45389a12248d61e76f144a841429551fd6208201b535b09868 AS build
 # go.mod's version is the toolchain; never download another one during the build.
 ENV GOTOOLCHAIN=local CGO_ENABLED=0 GOFLAGS=-mod=readonly
 WORKDIR /src/services/api
